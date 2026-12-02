@@ -1,5 +1,5 @@
-const CACHE = "clareia-shell-v2";
-const SHELL = ["/", "/manifest.webmanifest", "/icon.svg", "/vendor/supabase.js"];
+const CACHE = "clareia-shell-v3";
+const SHELL = ["/", "/manifest.webmanifest", "/clareia-logo.jpg", "/vendor/supabase.js"];
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)));
   self.skipWaiting();
