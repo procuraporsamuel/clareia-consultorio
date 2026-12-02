@@ -1,0 +1,7 @@
+name = "clareia-privado"
+pages_build_output_dir = "./public"
+compatibility_date = "2026-12-02"
+
+[vars]
+SUPABASE_URL = "https://alzhnwvjohavbyjcuacx.supabase.co"
+SUPABASE_ANON_KEY = "sb_publishable_PadDSqcK9d3PROitAVcOjA_UnpmzY0O"
