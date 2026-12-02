@@ -8,5 +8,5 @@
   "display": "standalone",
   "background_color": "#f6f7f2",
   "theme_color": "#287764",
-  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+  "icons": [{ "src": "/clareia-logo.jpg", "sizes": "922x958", "type": "image/jpeg", "purpose": "any" }]
 }
